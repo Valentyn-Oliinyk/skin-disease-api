@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# TensorFlow / Keras
+*.h5
+saved_model/
+skin_disease_model_export/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
